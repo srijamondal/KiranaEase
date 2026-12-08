@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KiranaEase - Store Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+            <h2>🛒 KiranaEase</h2>
+            <p class="tagline">Smart Store Management</p>
+
+            <nav>
+                <a class="active" href="#" data-page="dashboard">Dashboard</a>
+                <a href="#" data-page="products">Products</a>
+                <a href="#">Inventory</a>
+                <a href="#" data-page="voice-order">Voice Order Assistant</a>
+                <a href="#">Billing / POS</a>
+                <a href="#">Customers & Khata</a>
+                <a href="#">Suppliers</a>
+                <a href="#">Expenses</a>
+                <a href="#">Reports</a>
+            </nav>
+        </aside>
+
+        <main class="main-content" id="main-content">
+
+            <header>
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Welcome back! Here's your store overview.</p>
+                </div>
+                <div class="store-status">● Store Active</div>
+            </header>
+
+            <section class="stats">
+
+                <div class="stat-card">
+                    <p>Today's Sales</p>
+                    <h2>₹0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Total Products</p>
+                    <h2>0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Low Stock Items</p>
+                    <h2>0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Pending Payments</p>
+                    <h2>₹0</h2>
+                </div>
+
+            </section>
+
+            <section class="welcome-card">
+                <h2>Welcome to KiranaEase!</h2>
+                <p>Manage your kirana store easily with smart digital tools.</p>
+                <button>Explore Store</button>
+            </section>
+
+            <section class="quick-actions">
+                <h2>Quick Actions</h2>
+
+                <div class="action-grid">
+                    <div class="action-card">📦<h3>Add Product</h3></div>
+                    <div class="action-card">🎙️<h3>Voice Order</h3></div>
+                    <div class="action-card">🧾<h3>Create Bill</h3></div>
+                    <div class="action-card">👥<h3>Customers</h3></div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
