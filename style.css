@@ -331,3 +331,40 @@ button {
         padding: 15px;
     }
 }
+/* Recent Activity Section */
+.recent-activity {
+    background: #ffffff;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.recent-activity h2 {
+    margin-bottom: 20px;
+    color: #193b2d;
+}
+
+.activity-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background: #f4faf6;
+    border-radius: 10px;
+}
+
+.activity-item span {
+    font-size: 28px;
+}
+
+.activity-item h4 {
+    margin: 0 0 5px;
+    color: #193b2d;
+}
+
+.activity-item p {
+    margin: 0;
+    color: #777;
+    font-size: 14px;
+}
